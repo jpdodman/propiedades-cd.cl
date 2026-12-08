@@ -1,1 +1,0 @@
-# propiedades-cd.cl
